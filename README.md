@@ -25,7 +25,6 @@ This project analyzes a Spotify-inspired A/B testing experiment to evaluate whet
 1. Continue improving the Video-First Discovery Feed to increase user engagement.
 2. Make video previews more engaging to encourage users to explore and listen to more podcasts.
 3. Monitor app crashes to ensure the new feed does not negatively affect app performance.
-4. Run a larger experiment to validate the results before a full rollout.
 
 ## Conclusion
 The new Video-First Discovery Feed showed promising results in improving podcast listening time and user engagement. However, further testing is recommended before making a full rollout decision.

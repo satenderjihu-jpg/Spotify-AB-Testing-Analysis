@@ -28,6 +28,3 @@ This project analyzes a Spotify-inspired A/B testing experiment to evaluate whet
 
 ## Conclusion
 The new Video-First Discovery Feed showed promising results in improving podcast listening time and user engagement. However, further testing is recommended before making a full rollout decision.
-
-## Disclaimer
-This is a Spotify-inspired analytical case study and is not an official Spotify experiment.
